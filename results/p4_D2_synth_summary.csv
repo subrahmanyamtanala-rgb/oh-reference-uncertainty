@@ -1,0 +1,28 @@
+scenario,sa,sc,model,rmse_clean_mean,rmse_clean_std,disc_pp_mean,disc_pp_std,hw_true_mean,hw_true_std,cov_true_mean,cov_true_std
+independent,0.0,0.0,diag,2.655,,1.972,,3.571,,0.8,
+independent,0.0,0.0,free,2.656,,1.988,,3.595,,0.8,
+independent,0.0,0.0,full,2.656,,1.975,,3.578,,0.8,
+independent,0.5,0.0,diag,2.68,0.054,1.971,0.035,3.588,0.047,0.809,0.017
+independent,0.5,0.0,free,2.684,0.06,2.053,0.034,3.709,0.047,0.817,0.02
+independent,0.5,0.0,full,2.68,0.054,1.974,0.034,3.595,0.046,0.809,0.017
+independent,1.0,0.0,diag,2.68,0.08,1.895,0.099,3.527,0.135,0.802,0.022
+independent,1.0,0.0,free,2.68,0.08,2.164,0.086,3.923,0.122,0.843,0.02
+independent,1.0,0.0,full,2.683,0.078,1.901,0.096,3.532,0.135,0.8,0.02
+independent,2.0,0.0,diag,2.953,0.226,1.983,0.347,3.82,0.547,0.797,0.052
+independent,2.0,0.0,free,2.992,0.24,2.841,0.226,5.101,0.412,0.891,0.031
+independent,2.0,0.0,full,2.962,0.225,1.992,0.339,3.832,0.542,0.797,0.052
+independent,4.0,0.0,diag,3.29,0.197,1.159,0.622,3.386,0.676,0.674,0.097
+independent,4.0,0.0,free,3.306,0.212,4.19,0.226,7.405,0.349,0.977,0.008
+independent,4.0,0.0,full,3.289,0.196,1.158,0.622,3.385,0.671,0.67,0.098
+independent + per-cell common,0.5,0.5,diag,2.675,0.066,1.887,0.057,3.465,0.085,0.809,0.017
+independent + per-cell common,0.5,0.5,free,2.679,0.065,2.035,0.053,3.685,0.08,0.827,0.019
+independent + per-cell common,0.5,0.5,full,2.684,0.051,1.927,0.051,3.566,0.071,0.814,0.016
+independent + per-cell common,1.0,1.0,diag,2.796,0.131,1.654,0.131,3.189,0.182,0.744,0.03
+independent + per-cell common,1.0,1.0,free,2.803,0.127,2.202,0.098,3.988,0.146,0.841,0.014
+independent + per-cell common,1.0,1.0,full,2.79,0.162,1.901,0.109,3.718,0.127,0.814,0.034
+independent + per-cell common,2.0,2.0,diag,3.54,0.642,1.126,0.694,3.053,0.881,0.583,0.099
+independent + per-cell common,2.0,2.0,free,3.491,0.58,3.185,0.333,5.641,0.578,0.878,0.054
+independent + per-cell common,2.0,2.0,full,3.318,0.51,1.956,0.203,4.41,0.255,0.813,0.065
+independent + per-cell common,4.0,4.0,diag,4.466,0.989,0.707,1.296,3.519,1.657,0.5,0.154
+independent + per-cell common,4.0,4.0,free,4.619,0.838,4.824,0.88,8.84,1.357,0.93,0.054
+independent + per-cell common,4.0,4.0,full,4.427,0.975,1.742,0.743,6.22,0.529,0.813,0.113
